@@ -2,7 +2,11 @@
 
 [Gra](https://rszarf-1.github.io/zlecenie-dla-doradcy-bardach/krok-5/) · [Formularz wyników i opinii](https://docs.google.com/forms/d/e/1FAIpQLSe9f8FNmwiIO4TEbhTFR7nSGRQE4Oip-UBD5duIzJWzV771oQ/viewform) · [Spis lektur i gier](https://rszarf-1.github.io/zlecenie-dla-doradcy-bardach/materialy/)
 
-Wydanie online 2.0.1, 16 listopada 2026. Format zapisów pozostaje 2.0.0, kod B5.2. Zachowano zadania, programy, klientów, reguły i dane z wcześniejszego wydania. Wszystkie liczby ćwiczenia są fikcyjne.
+Wydanie online 2.0.2, 27 listopada 2026. Format zapisów pozostaje 2.0.0, kod B5.2. Zachowano zadania, programy, klientów i dane z wcześniejszego wydania. Wszystkie liczby ćwiczenia są fikcyjne.
+
+Poprawiono wpisywanie liczb ujemnych. Przycisk ± przy każdym polu liczbowym dodaje lub usuwa minus także wtedy, gdy brakuje go na klawiaturze telefonu. Działa również na pustym polu. Akceptowane są zwykły minus (-), minus matematyczny (−) i typograficzna półpauza (–), z przecinkiem albo kropką dziesiętną. Przy poprzednim zapisie z minusem matematycznym wynik może zostać skorygowany po ponownym odczycie w nowym dekoderze; treść pierwszej i aktualnej próby pozostaje zachowana.
+
+Odśwież otwartą stronę, aby wczytać poprawkę. Postęp przy tym samym adresie i na tym samym urządzeniu pozostaje zapisany. Możesz wcześniej pobrać kopię JSON przez „Zapis / odczyt”.
 
 Wybierz swój program i klienta, wykonaj pięć misji. Zachowaj JSON jako kopię. W „Zapis / odczyt” rozwiń „Przenieś zapis kodem B5.2” i wybierz „Kopiuj kod”. W formularzu podaj kod, zespół i etap pracy, następnie wybierz „Prześlij”. Nie musisz przepisywać analizy. Możesz też zgłosić pracę nieukończoną.
 
